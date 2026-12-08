@@ -120,3 +120,8 @@ line = input("> ").strip()
         if not found:
             print("No further resolution possible.")
             return
+print("=> { } Hence proved.")
+
+if __name__ == "__main__":
+    main()
+
